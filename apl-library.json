@@ -1,0 +1,20 @@
+{
+  "name": "git_remote_codecommit",
+  "package": "git-remote-codecommit",
+  "version": "1.0.0",
+  "title": "مكتبة git_remote_codecommit — مكتبة git_remote_codecommit للغة APL للغة APL",
+  "description": "مكتبة git_remote_codecommit للغة APL. كلمات عربية للغة APL تلف حزمة git_remote_codecommit.",
+  "entry": "git_remote_codecommit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "git-remote-codecommit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "git_remote_codecommit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-git_remote_codecommit"
+}
