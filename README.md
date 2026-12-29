@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة git_remote_codecommit للغة APL
 
 مكتبة git_remote_codecommit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `git_remote_codecommit`.
